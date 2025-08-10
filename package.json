@@ -1,0 +1,24 @@
+{
+	"name": "mcp-playground",
+	"version": "1.0.0",
+	"description": "mcp playground",
+	"main": "main.ts",
+	"type": "module",
+	"scripts": {
+		"test": "echo \"Error: no test specified\" && exit 1"
+	},
+	"keywords": [
+		"ai",
+		"mcp",
+		"ai agent",
+		"playground",
+		"wheater"
+	],
+	"author": "@davidalvarezcastro",
+	"packageManager": "pnpm@10.14.0",
+	"license": "MIT",
+	"dependencies": {
+		"@modelcontextprotocol/sdk": "1.9.0",
+		"zod": "3.24.2"
+	}
+}

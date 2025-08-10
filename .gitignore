@@ -1,0 +1,32 @@
+# Node modules
+node_modules/
+
+# pnpm
+.pnpm/
+.pnpm-debug.log
+
+# Optional: Si usas turbo, vite o similares
+dist/
+build/
+.cache/
+output/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editor config
+.vscode/
+.idea/
+*.swp
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Env files
+.env
+.env.local
+.env.*.local
